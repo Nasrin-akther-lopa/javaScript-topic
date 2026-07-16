@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- tailwind CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font -CDN -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        h1 {
+            text-align: center;
+            
+            border-bottom: 6px solid rgb(173, 144, 144);
+        }
+
+        table,
+        th,
+        td {
+            border: 2px solid rgb(141, 113, 130);
+            padding: 15px;
+            font-size: large;
+
+        }
+
+        ;
+    </style>
+
+</head>
+
+<body class="bg-black text-slate-100">
+
+
+    <section>
+
+        <h1 class="font-extrabold text-4xl pt-8 text-purple-600 animate-bounce">JS TOPIC</h1>
+        <div class="text-center font-bold text-2xl">
+
+            <h4>#Loop</h4>
+            <h4>#Array</h4>
+            <h4>#Object</h4>
+            <h4>#Function</h4>
+            <h4>#Array Function</h4>
+        </div>
+        <table class="table">
+            <tr>
+                <th>JS topic</th>
+                <th>explaintion</th>
+            </tr>
+
+
+            <tr>
+                <td>***variable---var,let,const</td>
+                <td>data rakha hoi</td>
+            </tr>
+            <tr>
+                <td>***Loop</td>
+                <td>loop-এর কাজ হলো একই কাজ বারবার করার জন্য....</td>
+            </tr>
+            <tr>
+                <td>*** for loop</td>
+                <td>for (let i = 1; i = 5; i++) { <br>
+                    console.log("Hello World"); <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>** while loop</td>
+                <td>while(condition){ <br>
+                    // code <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>*** for…in loop</td>
+                <td>object e use kore
+                    <hr>
+                    for (let key in objectOrArray) { <br>
+                    // key বা index ব্যবহার করে কাজ করো <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td> *** for…of loop </td>
+                <td>array te use kore
+                    <hr>
+                    for (let value of iterable) { <br>
+                    // value ব্যবহার করে কাজ করো <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>***Function</td>
+                <td>function functionName(parameters) { <br>
+                    // এখানে কাজ হবে <br>
+                    return value; <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>***Arrow function</td>
+                <td>const add = (a, b) => { <br>
+                    return a + b; <br>
+                    }; <br>
+
+                    console.log(add(5, 3)); <br>// আউটপুট: 8
+                </td>
+            </tr>
+            <tr>
+                <td>***Object</td>
+                <td>const objectName = { <br>
+                    name: saiful islam , <br>
+                    age: 21, <br>
+
+                    };
+                </td>
+            </tr>
+            <tr>
+                <td>***Array</td>
+                <td>const fruits = ["apple", "banana", "mango"]</td>
+            </tr>
+
+            <tr>
+                <td>***if-else</td>
+                <td>if (condition) { <br>
+                    // যদি condition true হয়, এই কাজ হবে <br>
+                    } else { <br>
+                    // যদি condition false হয়, এই কাজ হবে <br>
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td>***Operators</td>
+                <td>1| + → যোগ
+                    <hr>
+
+                    2| - → বিয়োগ
+                    <hr>
+
+                    3| * → গুণ
+                    <hr>
+
+                    4| / → ভাগ
+                    <hr>
+
+                    5| % → ভাগশেষ
+                </td>
+            </tr>
+            <tr>
+                <td>***Comparison Operators</td>
+                <td> 1| == → সমান কি না
+                    <hr>
+
+                    2| === → value + type সমান কি না
+                    <hr>
+
+                    3| != → সমান নয়
+                    <hr>
+
+                    4| > → বড়
+                    <hr>
+
+                    5| ছোট>= → বড় বা সমান
+                    <hr>
+            </tr>
+
+
+            <tr>
+                <td>***perseInt()</td>
+                <td>স্ট্রিংকে পূর্ণসংখ্যায় (integer) রূপান্তর করে
+                    <br>
+                    let num = "123";
+                    <br>
+                    console.log(parseInt(num));
+                    <br> // 123
+                </td>
+            </tr>
+            <tr>
+                <td>***parseFloat()</td>
+                <td>স্ট্রিংকে দশমিক সংখ্যায় রূপান্তর করে।
+                    <br> let num = "12.34";
+                    console.log(parseFloat(num));
+                    <br>// 12.34
+                </td>
+            </tr>
+            <tr>
+                <td>***typeof</td>
+                <td>কোন ভেরিয়েবল বা মানের টাইপ কি, সেটা জানায়।
+                    <br>
+                    let a = 10;
+                    console.log(typeof a);
+                    <br> // "number"
+                </td>
+            </tr>
+            <tr>
+                <td>***.length</td>
+                <td>স্ট্রিং বা অ্যারের দৈর্ঘ্য (length) জানায়।
+                    <br>let arr = [1,2,3];
+                    <br>
+                    console.log(arr.length);
+                    <br> // 3
+                </td>
+            </tr>
+            <tr>
+                <td>***.push()</td>
+                <td>অ্যারের শেষে নতুন এলিমেন্ট যোগ করে।
+                    <br>let arr = [1,2];
+                    <br>
+                    arr.push(3);
+                    <br>
+                    console.log(arr);
+                    <br> // [1,2,3]
+                </td>
+            </tr>
+            <tr>
+                <td>***.pop()</td>
+                <td>অ্যারের শেষ এলিমেন্ট সরিয়ে দেয় এবং সেটি রিটার্ন করে।
+                    <br>let arr = [1,2,3];
+                    <br>
+                    let removed = arr.pop();
+                    <br>
+                    console.log(arr);
+                    <br> Ans:- [1,2]
+                    <br>
+                    console.log(removed);
+                    <br> Ans:- 3
+                </td>
+            </tr>
+            <tr>
+                <td>***.shift()</td>
+                <td>অ্যারের প্রথম এলিমেন্ট সরায় এবং রিটার্ন করে
+                    <br>let arr = [1,2,3];
+                    <br>
+                    let first = arr.shift();
+                    <br>
+                    console.log(arr);
+                    <br>ans: [2,3]
+                    console.log(first);
+                    <br> ans: 1
+                </td>
+            </tr>
+            <tr>
+                <td>***.unshift()</td>
+                <td>অ্যারের প্রথমে নতুন এলিমেন্ট যোগ করে।
+                    <br>
+                    let arr = [2,3];
+                    <br>
+                    arr.unshift(1);
+                    <br>
+                    console.log(arr);
+                    <br> ans: [1,2,3]
+                </td>
+            </tr>
+            <tr>
+                <td>***.includes()</td>
+                <td>চেক করে অ্যারে বা স্ট্রিংতে একটি মান আছে কি না।
+                    <br>let arr = [1,2,3];
+                    <br>
+                    console.log(arr.includes(2));
+                    <br> ans: true
+                </td>
+            </tr>
+            <tr>
+                <td>**.indexOf()</td>
+                <td>কোন মানের অবস্থান (index) অ্যারে বা স্ট্রিংয়ে দেখায়।
+                    <br> let arr = [1,2,3];
+                    <br>
+                    console.log(arr.indexOf(2));
+                    <br> ans:- 1
+                </td>
+            </tr>
+            <tr>
+                <td>**Array.isArray()</td>
+                <td>চেক করে একটি ভেরিয়েবল অ্যারে কি না।
+                    <br>let arr = [1,2,3];
+                    <br>
+                    console.log(Array.isArray(arr));
+                    <br> ans:- true
+                </td>
+            </tr>
+            <tr>
+                <td>**join()</td>
+                <td>অ্যারের সব এলিমেন্টকে স্ট্রিংয়ে রূপান্তর করে এবং কনেক্ট করে।
+                    <br> let arr = [1,2,3];
+                    <br>
+                    console.log(arr.join("-"));
+                    <br> Ans:- "1-2-3"
+                </td>
+            </tr>
+            <tr>
+                <td>**concat()</td>
+                <td>দুই বা তার বেশি অ্যারে মিলিয়ে নতুন অ্যারে তৈরি করে।
+                    <br>let arr1 = [1,2];
+                    <br>
+                    let arr2 = [3,4];
+                    <br>
+                    console.log(arr1.concat(arr2));
+                    <br> // [1,2,3,4]
+                </td>
+            </tr>
+            <tr>
+                <td>**slice()</td>
+                <td>অ্যারের একটি অংশ কেটে নতুন অ্যারে তৈরি করে (মূল অ্যারে অপরিবর্তিত থাকে)।
+                    <br>
+                    let arr = [1,2,3,4];
+                    <br>
+                    console.log(arr.slice(1,3));
+                    <br> // [2,3]
+                </td>
+            </tr>
+            <tr>
+                <td>**splice()</td>
+                <td>অ্যারের কোনো অংশ কেটে ফেলে বা নতুন এলিমেন্ট যোগ করে।
+                    <hr>
+                    let arr = [1,2,3,4];
+                    <br>
+                    arr.splice(1,2,9,8);
+                    <br> // index 1 থেকে 2টি মুছে 9,8 যোগ
+                    <br>
+                    console.log(arr);
+                    <br> // [1,9,8,4]
+                </td>
+            </tr>
+            <tr>
+                <td>**break</td>
+                <td>লুপ সম্পূর্ণভাবে বন্ধ করে দেয়।
+                </td>
+            </tr>
+            <tr>
+                <td>**continue</td>
+                <td>বর্তমান iteration বাদ দিয়ে পরের iteration চালায়।
+                </td>
+            </tr>
+            <tr>
+                <td>**toLowerCase()</td>
+                <td>স্ট্রিংকে ছোট হরফে রূপান্তর করে।
+                    <br>let str = "HELLO";
+                    <br>
+                    console.log(str.toLowerCase());
+                    <br> // "hello"
+                </td>
+            </tr>
+            <tr>
+                <td>**toUpperCase()</td>
+                <td>স্ট্রিংকে বড় হরফে রূপান্তর করে।
+                    <br>let str = "hello";
+                    <br>
+                    console.log(str.toUpperCase());
+                    <br> // "HELLO"
+                </td>
+            </tr>
+            <tr>
+                <td>**trim()</td>
+                <td>স্ট্রিংয়ের শুরু এবং শেষে থাকা extra space সরায়।
+                    <br>let str = " hello ";
+                    <br>
+                    console.log(str.trim());
+                    <br> // "hello"
+                </td>
+            </tr>
+            <tr>
+                <td>**split()</td>
+                <td>স্ট্রিংকে নির্দিষ্ট চর বা শব্দে ভাগ করে অ্যারে বানায়।
+                    <br>let str = "a,b,c";
+                    <br>
+                    console.log(str.split(","));
+                    <br> // ["a","b","c"]
+                </td>
+            </tr>
+
+            <tr>
+                <td>***dot notation (.)</td>
+                <td>অবজেক্টের প্রোপার্টিতে অ্যাক্সেস করতে ব্যবহার হয়।
+                    <br>let obj = {name:"Arohi"};
+                    <br>
+                    console.log(obj.name);
+                    <br> // "Arohi"
+                </td>
+            </tr>
+            <tr>
+                <td>***bracket notation ( [] )</td>
+                <td>অবজেক্ট প্রোপার্টি বা অ্যারের এলিমেন্টে অ্যাক্সেস।
+                    <br>let obj = {name:"Arohi"};
+                    <br>
+                    console.log(obj["name"]);
+                    <br> // "Arohi"
+                    <br>
+                    <br>
+
+                    let arr = [10,20,30];
+                    <br>
+                    console.log(arr[1]);
+                    <br> // 20
+                </td>
+            </tr>
+            <tr>
+                <td>**delete</td>
+                <td>অবজেক্ট থেকে একটি প্রোপার্টি মুছে দেয়।
+                    <br>let obj = {name:"Arohi", age:17};
+                    <br>
+                    delete obj.age;
+                    <br>
+                    console.log(obj);
+                    <br> // {name: "Arohi"}
+                </td>
+            </tr>
+            <tr>
+                <td>**.reverse()</td>
+                <td>Array এর elements উল্টে দেয়</td>
+            </tr>
+
+            <tr>
+                <td>***.Math.min()</td>
+                <td>সব সংখ্যার মধ্যে ছোটতম সংখ্যা return করে</td>
+            </tr>
+            <tr>
+                <td>***.Math.max()</td>
+                <td>সব সংখ্যার মধ্যে বড়তম সংখ্যা return করে</td>
+            </tr>
+
+            <tr>
+                <td>***.getElementById()</td>
+                <td>document.getElementById("myDiv")</td>
+            </tr>
+            <tr>
+                <td>***.getElementsByTagName()</td>
+                <td>document.getElementsByTagName("p")</td>
+            </tr>
+            <tr>
+                <td>***.getElementsByClassName()</td>
+                <td>document.getElementsByClassName("box")</td>
+            </tr>
+            <tr>
+                <td>***.querySelector()</td>
+                <td>document.querySelector(".box")</td>
+            </tr>
+            <tr>
+                <td>***.querySelectorAll()</td>
+                <td>document.querySelectorAll("p")</td>
+            </tr>
+            <tr>
+                <td>#[document.getElementById().style.backgroundColor="red"]</td>
+            </tr>
+            <tr>
+                <td>**.getAttribute()</td>
+            </tr>
+            <tr>
+                <td>***.classList</td>
+                <td>Element এর সব class গুলো access বা manipulate করার জন্য</td>
+            </tr>
+            <tr>
+                <td>***classList.add()</td>
+                <td>element.classList.add("highlight")Element এর class
+                    এ নতুন class যোগ করে .... classList দিয়ে তুমি add(), remove(), toggle(), contains()
+                    method ব্যবহার করতে পারো।</td>
+            </tr>
+            <tr>
+                <td>***classList.remove()</td>
+                <td>element.classList.remove(""); </td>
+            </tr>
+            <tr>
+                <td>**setAttribute()</td>
+                <td>element.setAttribute("id","myDiv")</td>
+            </tr>
+            <tr>
+                <td>.removeAttribute()</td>
+                <td>Element থেকে একটি attribute remove করে ....
+                    element.removeAttribute("id")</td>
+            </tr>
+
+            <tr>
+                <td>***.innerText</td>
+                <td>HTML element এর text content দেখায় বা পরিবর্তন করে element.innerText = "Hello"</td>
+            </tr>
+            <tr>
+                <td>***innerHTML</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>*!important</td>
+            </tr>
+            <tr>
+                <td>**createElement()</td>
+                <td>নতুন HTML element তৈরি করে
+                    document.createElement("div")</td>
+            </tr>
+            <tr>
+                <td>***appendChild()</td>
+                <td>Parent element এর ভিতরে নতুন child যোগ করে
+                    parent.appendChild(child)</td>
+            </tr>
+
+            <tr>
+                <td>***onclick</td>
+                <td>element.onclick = function(){ alert("clicked") }</td>
+            </tr>
+            <tr>
+                <td>***.addEventListener()</td>
+                <td>button.addEventListener("click", ()=>{ alert("Clicked") })</td>
+            </tr>
+            <tr>
+                <td> #-- event.preventDefault() </td>
+                <td> Default browser behavior prevent করে (e.g., form submit)
+                    form.addEventListener("submit", e=> e.preventDefault())</td>
+            </tr>
+            <tr>
+                <td>#-- window.location.href = "file name" </td>
+                <td> window.location.href = "index.html"</td>
+            </tr>
+            <tr>
+                <td>#-- element.style.display = "block"/"none" </td>
+                <td>element.style.display = "none" বা "block"</td>
+            </tr>
+
+            <tr>
+                <td>**Default parameters</td>
+                <td>function greet(name = "Arohi") {}</td>
+            </tr>
+            <tr>
+                <td>***Arrow function</td>
+                <td>const add = (a, b) => a + b;</td>
+            </tr>
+            <tr>
+                <td>***Spread Operator (...)</td>
+                <td>let arr2 = [...arr1, 4, 5];</td>
+            </tr>
+            <tr>
+                <td>***Object Destructuring</td>
+                <td>let person = {name: "Arohi", age: 17, city: "Dhaka"};
+                    let {name, age} = person;
+                </td>
+            </tr>
+            <tr>
+                <td>***Array Destructuring</td>
+                <td>let numbers = [10, 20, 30, 40];
+                    let [a, b] = numbers;</td>
+            </tr>
+            <tr>
+                <td>**Object.keys(obj)</td>
+                <td>Object এর সব keys return করে array আকারে..Object.keys({a:1,b:2}) → ["a","b"]</td>
+            </tr>
+            <tr>
+                <td>**Object.values(obj)</td>
+                <td>Object এর সব values return করে array আকারে.. Object.values({a:1,b:2}) → [1,2]</td>
+            </tr>
+            <tr>
+                <td>**Object.entries(obj)</td>
+                <td>Object এর [key, value] pairs return করে array আকারে , Object.entries({a:1,b:2}) → [["a",1],["b",2]]
+                </td>
+            </tr>
+            <tr>
+                <td>**Object.seal(obj)</td>
+                <td>Object কে seal করে → নতুন property add করা যাবে না, কিন্তু existing value change করা যাবে .let
+                    obj={a:1}; Object.seal(obj); obj.b=2; console.log(obj) → {a:1}</td>
+            </tr>
+            <tr>
+                <td>**Object.freeze(obj)</td>
+                <td>Object freeze করে → property add/remove/change সব blocked ,,,let obj={a:1}; Object.freeze(obj);
+                    obj.a=2; console.log(obj) → {a:1}</td>
+            </tr>
+            <tr>
+                <td>***optional chaing [?] </td>
+            </tr>
+            <tr>
+                <td>***.map()</td>
+                <td>const nums = [1,2,3,4,5];
+                    <br> nums.map(n => n * 2);
+                    <br>
+                    === [2,4,6,8,10]
+                </td>
+            </tr>
+            <tr>
+                <td>***forEach()</td>
+                <td>const nums = [1,2,3,4,5];
+                    <br> nums.forEach(n => console.log(n));
+                    <br> শুধু print করে, return নাই
+                </td>
+            </tr>
+            <tr>
+                <td>***filter()</td>
+                <td>const nums = [1,2,3,4,5];
+                    <br>nums.filter(n => n % 2 === 0);
+                    <br>== [2,4]
+                </td>
+            </tr>
+            <tr>
+                <td>***find()</td>
+                <td>const nums = [1,2,3,4,5];
+                    <br>nums.find(n => n > 3);
+                    <br> 4
+                </td>
+            </tr>
+            <tr>
+                <td>**reduce()</td>
+            </tr>
+
+            <tr>
+                <td>*parentNode</td>
+            </tr>
+            <tr>
+                <td>*childNodes</td>
+            </tr>
+
+            <tr>
+                <td>***Parameter</td>
+                <td>function sum(a, b){ return a+b; } → এখানে a এবং b হলো parameters</td>
+            </tr>
+            <tr>
+                <td>***Argument</td>
+                <td>sum(2,3) → এখানে 2 এবং 3 হলো arguments</td>
+            </tr>
+
+            <tr>
+                <td>**.sort()</td>
+                <td>let fruits = ["banana", "apple", "mango"];
+                    <br>
+                    fruits.sort();
+                    <br>
+                    console.log(fruits);
+                    <br> // ["apple", "banana", "mango"]
+                </td>
+            </tr>
+            <tr>
+                <td>*ascending</td>
+                <td>ছোট থেকে বড় ক্রমে sort করা</td>
+            </tr>
+            <tr>
+                <td>*descending</td>
+                <td>বড় থেকে ছোট ক্রমে sort করা</td>
+            </tr>
+
+            <tr>
+                <td>**Logical not [!]</td>
+                <td>! হলো logical NOT operator। এটা boolean value কে উল্টিয়ে দেয়।<br>console.log(!true); // false</td>
+            </tr>
+            <tr>
+                <td>**Dabule not [!!]</td>
+                <td>!! ব্যবহার করা হয় কোনো value কে Boolean এ convert করার জন্য।<br>console.log(!!0); // false (0 হলো
+                    falsy)</td>
+            </tr>
+            <tr>
+                <td>*Truthy Value</td>
+            </tr>
+            <tr>
+                <td>*Fallsy Value </td>
+            </tr>
+           
+            <tr>
+                <td>*Block Scope</td>
+            </tr>
+            <tr>
+                <td>*Globul Scope</td>
+            </tr>
+             <tr>
+                <td>*NoN Primitive Data type</td> <td> object , arry , function , data </td>
+            </tr>
+            <tr>
+                <td>*Primitive Data type</td> <td>number , string , boolean , null , undefined</td>
+            </tr>
+
+        </table>
+    </section>
+
+</body>
+
+</html>
